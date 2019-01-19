@@ -1,3 +1,7 @@
+# Architecture
+
+This page describes the technical aspects of how SwiftRewriter works, its inner architecture components, and the steps it takes to convert Objective-C into Swift, step-by-step.
+
 ## Architectural description
 
 The tool splits the conversion process into six discrete steps, which are, whenever possible, divided into separate project targets.
